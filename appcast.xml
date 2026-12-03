@@ -4,19 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Boink</title>
         <item>
-            <title>0.3.1</title>
-            <pubDate>Thu, 03 Dec 2026 12:20:25 +0000</pubDate>
-            <sparkle:version>22</sparkle:version>
-            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+            <title>0.3.2</title>
+            <pubDate>Thu, 03 Dec 2026 12:34:10 +0000</pubDate>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<ul>
-<li>The photo really appears in the welcome now</li>
+<li>Key IDs long enough to compare, and plainly public</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/agensdev/boink-releases/releases/download/v0.3.1/Boink.zip" length="12324660" type="application/octet-stream" sparkle:edSignature="F6bXBzNSgi+Fh8Edz+rCKTvccpbIhM629MUyVCBSjNkDbp8EZG5UwLfwz+UV35tm1QD76O53QttKKs1D8FtqBA=="></enclosure>
+            <enclosure url="https://github.com/agensdev/boink-releases/releases/download/v0.3.2/Boink.zip" length="12331522" type="application/octet-stream" sparkle:edSignature="medFE7pwYv9JYKQMy8WLMS7x6CDvc46VyVdXAlySNX74MA+4aALvuJTx7NTp6xbjd/JuJ1WD1JxjZFWkmDadCQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: cBDTyDnwuzM5gWNEJ3qwIJggJKfBkQ5cQC6XNc75jN3RnW61A66HgSz06bfxKUod+3X/WeD5je2W5xp8nF3MAA==
-length: 1248
+edSignature: YT9Uh8IfTQOe8HeawriU7Z4fSQ+Hv8fVTui/I0OFu6ZqtTCWT/sdnxP8e7hNnowhRNQajumJejfnhfpWgKKFCQ==
+length: 1255
 -->
