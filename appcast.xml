@@ -4,24 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Boink</title>
         <item>
-            <title>0.3.0</title>
-            <pubDate>Thu, 03 Dec 2026 11:08:21 +0000</pubDate>
-            <sparkle:version>21</sparkle:version>
-            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <title>0.3.1</title>
+            <pubDate>Thu, 03 Dec 2026 12:20:25 +0000</pubDate>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<ul>
-<li>Invite someone who doesn't have Boink yet; invites last an hour</li>
-<li>Light, dark or system; every setting for agents too</li>
-<li>The welcome's beans watch the pointer; the photo arrives in a sparkle</li>
-<li>The full name from the Mac account; starting over removes everything</li>
-<li>Home and cards slide past each other; the welcome leaves the keyboard alone</li>
-<li>Invites without asking for a name; /boink alone sends the current work; no shrinking while open</li>
+<li>The photo really appears in the welcome now</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/agensdev/boink-releases/releases/download/v0.3.0/Boink.zip" length="12323542" type="application/octet-stream" sparkle:edSignature="L0Er5grfHhlVv5a7VhRtWrEurhthvBF9Ro2nXd17GLZ75TwUda0Cs04s0qQM83cUk1thvlgxRenYdvHmQk8tDw=="></enclosure>
+            <enclosure url="https://github.com/agensdev/boink-releases/releases/download/v0.3.1/Boink.zip" length="12324660" type="application/octet-stream" sparkle:edSignature="F6bXBzNSgi+Fh8Edz+rCKTvccpbIhM629MUyVCBSjNkDbp8EZG5UwLfwz+UV35tm1QD76O53QttKKs1D8FtqBA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: N/euy/zyLSZdpbGo5zQJQo/NBEKjkK6M/SdqB+VYfTiyNgU5F4th4ohT6t9fwcXkiJh25dYeQ/meZ4kn6JaBAg==
-length: 1676
+edSignature: cBDTyDnwuzM5gWNEJ3qwIJggJKfBkQ5cQC6XNc75jN3RnW61A66HgSz06bfxKUod+3X/WeD5je2W5xp8nF3MAA==
+length: 1248
 -->
