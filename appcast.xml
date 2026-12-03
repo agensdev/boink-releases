@@ -4,20 +4,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Boink</title>
         <item>
-            <title>0.2.1</title>
-            <pubDate>Thu, 03 Dec 2026 07:44:39 +0000</pubDate>
-            <sparkle:version>15</sparkle:version>
-            <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+            <title>0.3.0</title>
+            <pubDate>Thu, 03 Dec 2026 11:08:21 +0000</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<ul>
-<li>Apple silicon only: half the download</li>
-<li>The logo as files: SVG, PDF and PNG of every variant</li>
+<li>Invite someone who doesn't have Boink yet; invites last an hour</li>
+<li>Light, dark or system; every setting for agents too</li>
+<li>The welcome's beans watch the pointer; the photo arrives in a sparkle</li>
+<li>The full name from the Mac account; starting over removes everything</li>
+<li>Home and cards slide past each other; the welcome leaves the keyboard alone</li>
+<li>Invites without asking for a name; /boink alone sends the current work; no shrinking while open</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/agensdev/boink-releases/releases/download/v0.2.1/Boink.zip" length="12023932" type="application/octet-stream" sparkle:edSignature="LDwPJ8Pja+M3oYejlrsS3uUnGN4mo2EpUlhkc+5fx6CxIMidqbX9PFVji8TODwxP/0Oy1fWeti7VCzpOjLPyCA=="></enclosure>
+            <enclosure url="https://github.com/agensdev/boink-releases/releases/download/v0.3.0/Boink.zip" length="12323542" type="application/octet-stream" sparkle:edSignature="L0Er5grfHhlVv5a7VhRtWrEurhthvBF9Ro2nXd17GLZ75TwUda0Cs04s0qQM83cUk1thvlgxRenYdvHmQk8tDw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: buQqaScfZP581NImhXBpG2+0s+roecaMxEHJnnii+jaDbly3IsjmQpGot1hxxXllChjNefMVMNrL2u1JzAUvBg==
-length: 1304
+edSignature: N/euy/zyLSZdpbGo5zQJQo/NBEKjkK6M/SdqB+VYfTiyNgU5F4th4ohT6t9fwcXkiJh25dYeQ/meZ4kn6JaBAg==
+length: 1676
 -->
