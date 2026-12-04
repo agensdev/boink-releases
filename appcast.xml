@@ -4,19 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Boink</title>
         <item>
-            <title>0.3.3</title>
-            <pubDate>Thu, 03 Dec 2026 12:44:47 +0000</pubDate>
-            <sparkle:version>24</sparkle:version>
-            <sparkle:shortVersionString>0.3.3</sparkle:shortVersionString>
+            <title>0.4.0</title>
+            <pubDate>Fri, 04 Dec 2026 07:59:31 +0000</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<ul>
-<li>Setup no longer stops at an expired invite</li>
+<li>Files, secrets, groups, your other Macs and a drop zone</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/agensdev/boink-releases/releases/download/v0.3.3/Boink.zip" length="12334328" type="application/octet-stream" sparkle:edSignature="7l2ULVP5tVfRQPuwcNInvJmdztKx3PZs2VIj89QGI1cMFf9lcIPkjH3Kp7w2zS+k+7CGB/kEoafDfsgIOJhqCQ=="></enclosure>
+            <enclosure url="https://github.com/agensdev/boink-releases/releases/download/v0.4.0/Boink.zip" length="12965811" type="application/octet-stream" sparkle:edSignature="mDRm3reHDnBNMPYMNq1blyqmhtbokPZqlrACegV7eBcLT6ZpDMAh7eeGAPYyZc0USKCuXx+B2wYaE/jOzp3fDA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: jPsUtHsYcav76GZA89SuIof0cyILNRcf1OjFkh9WLd7uumbBNBH7G2UxmqK+A1dtjBsW0LWSVCOQAbEyr3OZBg==
-length: 1247
+edSignature: SnL9KaAQCvqPxROoWV9SGJmyFhxv3FZkTiq7etkfk0251DKXSvrcdZjUf11JsHmi8/+SugMgFs7IEHNHOaYVCA==
+length: 1260
 -->
