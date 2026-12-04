@@ -4,19 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Boink</title>
         <item>
-            <title>0.4.0</title>
-            <pubDate>Fri, 04 Dec 2026 07:59:31 +0000</pubDate>
-            <sparkle:version>25</sparkle:version>
-            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <title>0.4.1</title>
+            <pubDate>Fri, 04 Dec 2026 08:42:32 +0000</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<ul>
-<li>Files, secrets, groups, your other Macs and a drop zone</li>
+<li>«Lars-Erik er ikke tilgjengelig» instead of a timeout</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/agensdev/boink-releases/releases/download/v0.4.0/Boink.zip" length="12965811" type="application/octet-stream" sparkle:edSignature="mDRm3reHDnBNMPYMNq1blyqmhtbokPZqlrACegV7eBcLT6ZpDMAh7eeGAPYyZc0USKCuXx+B2wYaE/jOzp3fDA=="></enclosure>
+            <enclosure url="https://github.com/agensdev/boink-releases/releases/download/v0.4.1/Boink.zip" length="12981466" type="application/octet-stream" sparkle:edSignature="n+YqhRgeuuVcXiQszn6M2X9pVAisCq3VEStN8KaGhfUf/2L92uSPJbBjZneOl6Z1V/fJ0wxLST0yphHCvNJLAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: SnL9KaAQCvqPxROoWV9SGJmyFhxv3FZkTiq7etkfk0251DKXSvrcdZjUf11JsHmi8/+SugMgFs7IEHNHOaYVCA==
+edSignature: hN5fQd/Uriif6C0NunIOmPZxAv/CznyN8ctK/CVXaKDdEEiY/GDKQQuM1lQvdUd08OdShFPbvbKmnXNnqIUYDA==
 length: 1260
 -->
