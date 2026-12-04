@@ -4,19 +4,36 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Boink</title>
         <item>
-            <title>0.4.1</title>
-            <pubDate>Fri, 04 Dec 2026 08:42:32 +0000</pubDate>
-            <sparkle:version>26</sparkle:version>
-            <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
+            <title>0.5.0</title>
+            <pubDate>Fri, 04 Dec 2026 11:02:01 +0000</pubDate>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<ul>
-<li>«Lars-Erik er ikke tilgjengelig» instead of a timeout</li>
-</ul>]]></description>
-            <enclosure url="https://github.com/agensdev/boink-releases/releases/download/v0.4.1/Boink.zip" length="12981466" type="application/octet-stream" sparkle:edSignature="n+YqhRgeuuVcXiQszn6M2X9pVAisCq3VEStN8KaGhfUf/2L92uSPJbBjZneOl6Z1V/fJ0wxLST0yphHCvNJLAg=="></enclosure>
+            <description><![CDATA[<style>
+:root { color-scheme: light dark; }
+body { font: 13px/1.45 -apple-system, BlinkMacSystemFont, sans-serif; margin: 0 2px 8px; }
+h2 { font-size: 13px; font-weight: 700; margin: 18px 0 6px; }
+h2:first-child { margin-top: 4px; }
+h3 { font-size: 12px; font-weight: 600; margin: 12px 0 4px; opacity: .75; }
+p { margin: 0 0 8px; }
+ul { margin: 0; padding-left: 18px; }
+li { margin: 0 0 6px; }
+code { font: 12px ui-monospace, Menlo, monospace; background: rgba(127,127,127,.16); padding: 1px 4px; border-radius: 4px; }
+a { color: #6e6ae8; }
+</style>
+<h2>✨ Nytt</h2>
+<ul><li><strong>Tre tydelige valg når en boink kommer.</strong> <em>Boinks forslag</em> er sessionen som passer best, og kortet sier hvorfor: «Samme repo og branch · ledig», «Handler om «push-varsler»» eller «Regelen for Jørund». <em>Sist brukt</em> er sessionen du var i sist. <em>Ny session</em> starter Claude eller Codex, som du velger i en meny. Return tar det uthevede valget. Boink gjetter alt selv på Mac-en din, uten AI og uten ventetid.</li><li><strong>Detaljer i historikken.</strong> Klikk en boink under «Nylig». Du ser om den var en direktemelding eller gikk til en gruppe, når den ble sendt, levert og åpnet, og hvor mottakeren sendte den. Teksten, filene og repoet er der også.</li><li><strong>Kontakter per Mac.</strong> En kollega er på Mac-en dere koblet dere sammen på. En Mac du legger til starter uten kollegaer, så Mac minien kan være din alene. Med «Legg også til på …» får en annen av Mac-ene dine kontakten. «Fjern fra …» tar dem bort fra én Mac. En Mac uten kontakten slipper dem ikke inn, og kollegaen får ikke vite om den.</li><li><strong>Spør før noe kommer inn</strong> (valgfritt, som AirDrop). Du godtar eller avviser tekst, filer og hemmeligheter før de lagres hos deg, og kan velge hva det gjelder. Avsenderen ser «Venter på at Jørund godtar …». Dine egne Mac-er spør aldri.</li><li><strong>Send innstillingene til en annen Mac.</strong> Utseende, lyd og «Spør før noe kommer inn» blir kopiert når du ber om det. Ellers er hver Mac satt opp på sin måte.</li><li><strong>Codex fra ChatGPT-appen holder.</strong> Boink finner Codex inne i ChatGPT-appen, så du trenger ikke å installere codex-kommandoen for å koble til Codex.</li></ul>
+<h2>💪 Bedre</h2>
+<ul><li><strong>Filer du får havner rett i Nedlastinger</strong>, ikke i en egen Boink-mappe.</li><li><strong>En ny session starter i repo-mappa</strong> boinken handler om, ikke i hjemmemappa.</li><li><strong>Finn kontakter på etternavn</strong>: «/boink dambakk» finner Christopher Dambakk.</li><li><strong>Agenten husker kallenavn.</strong> Når den ikke vet hvem «LE» er og du sier at det er Lars-Erik, lagrer den kallenavnet uten å spørre.</li><li><strong>Når du sender, sier kortet hva det venter på</strong>: at kollegaen skal godta, eller at Mac-en deres skal svare.</li><li><strong>En kopiert hemmelighet</strong> står som «Christopher kopierte den» under «Nylig».</li><li><strong>«Send alltid … til en ny session»</strong> bruker agenten du har valgt, Claude eller Codex.</li></ul>
+<h2>🐛 Fikset</h2>
+<ul><li><strong>Dra og slipp på Boink-ikonet virker fra flere steder.</strong> Før ble det ikke sendt noe når du slapp en fil fra miniatyren av et skjermbilde, fra Bilder eller fra Mail. Kommer ingen fil med, sier Boink fra i stedet for å gjøre ingenting.</li><li><strong>Det står ikke lenger</strong> at en ny Mac du legger til får kontaktene dine. Den får navnet og bildet ditt, og kontaktene legger du til selv.</li></ul>
+<h2>🤖 For agenter og terminalen</h2>
+<ul><li><code>boink sessions --for &lt;id&gt;</code> viser Boinks forslag og sist brukte session for en boink.</li><li><code>boink contacts</code> viser hvilke av Mac-ene dine en kontakt er på. <code>boink contacts off &lt;kontakt&gt; [mac]</code> og MCP-verktøyet <code>boink_remove_from_mac</code> tar en kontakt bort fra én Mac. Å legge til gjør du i appen.</li><li><code>boink alias &lt;kontakt&gt; &lt;kallenavn&gt; --add</code> og <code>add</code> i <code>boink_alias</code> legger til et kallenavn uten å fjerne de andre.</li><li><code>boink settings --ask on</code> slår på «Spør før noe kommer inn», også med <code>boink_change_settings</code>. Bare appen kan slå det av. <code>boink settings --send-to &lt;mac&gt;</code> sender innstillingene til en annen Mac.</li></ul>]]></description>
+            <enclosure url="https://github.com/agensdev/boink-releases/releases/download/v0.5.0/Boink.zip" length="13266970" type="application/octet-stream" sparkle:edSignature="er/lGrdDZu/CJlaUHcn9Ve8MhjhGi2tX++fZB/abcqEzPHrAy3McCIlGKk1eNg8ZLMQk6+YlGG45eJaZj7eaBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: hN5fQd/Uriif6C0NunIOmPZxAv/CznyN8ctK/CVXaKDdEEiY/GDKQQuM1lQvdUd08OdShFPbvbKmnXNnqIUYDA==
-length: 1260
+edSignature: bAc7h587SW+PH3U6X9kkWs420qf08bG8GSR9vMdywF2sQeYAumEDN58x/0/p7JqsvhQEa8gSFM21k7MYVA/9CQ==
+length: 5595
 -->
