@@ -4,10 +4,10 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Boink</title>
         <item>
-            <title>0.6.1</title>
-            <pubDate>Fri, 04 Dec 2026 19:43:38 +0000</pubDate>
-            <sparkle:version>32</sparkle:version>
-            <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
+            <title>0.7.0</title>
+            <pubDate>Tue, 08 Dec 2026 09:44:36 +0000</pubDate>
+            <sparkle:version>34</sparkle:version>
+            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<style>
@@ -23,15 +23,15 @@ code { font: 12px ui-monospace, Menlo, monospace; background: rgba(127,127,127,.
 a { color: #6e6ae8; }
 </style>
 <h2>✨ Nytt</h2>
-<ul><li><strong>Send en melding rett fra Boink.</strong> Klikk på et ansikt og velg «Send en melding …», skriv, og trykk Return. Den går rett til kollegaen, ikke til agenten, og du kan angre i noen sekunder som med andre boinks. De får den som en snakkeboble med «Svar» og «Lest», og du ser «Jørund leste den» under «Nylig». Vil de likevel gi den til en agent, kan de det. ⌥↩ gir ny linje, og trykker du «Angre», får du teksten tilbake.</li><li><strong>Se en hemmelighet du har fått.</strong> Klikk på øyet på kortet, så dekoder Boink den tegn for tegn foran deg. Klikk igjen, eller trykk ⌘Y, så blir den til prikker igjen. Som når du kopierer den, er den borte et minutt etter, og den som sendte, ser «Jørund så den».</li><li><strong>Boink sier fra når det finnes en ny versjon.</strong> Et lite banner på forsiden sier «Boink kan oppdateres fra 0.6.0 til 0.6.1». Klikk på det, så ser du hva som er nytt og kan oppdatere. Banneret blir stående til du har oppdatert eller hoppet over versjonen.</li></ul>
+<ul><li><strong>Svaret finner veien hjem.</strong> Svarer en kollega på noe du har boinket, står det «Svar på …» på kortet, og Boink foreslår sessionen du spurte fra. Er den lukket, foreslår Boink en i samme mappe. Du sender den fortsatt selv, med ett trykk. Det samme skjer hos kollegaen når du svarer i Boink.</li><li><strong>«Ta over».</strong> Be agenten din gi en branch videre (<code>/boink jørund ta over</code>), så får kollegaen commitene og det du ikke har committet ennå, som én pakke – bare det som er nytt sammenlignet med origin, ofte noen få KB. Sender kollegaen den til en session i samme repo, legger Boink den inn som <code>boink/&lt;navn&gt;/&lt;branch&gt;</code> ved siden av de andre branchene. Ingenting sjekkes ut, og agenten spør før den gjør noe med den. Ser Boink noe som ligner et passord eller en nøkkel, sender den ingenting.</li><li><strong>Se hvem som har samme repo åpent.</strong> Slår du på «Vis kollegaene hvilket repo du har åpent» under Innstillinger › Sikkerhet, får en kollega som har det samme repoet åpent et grønt merke, og du kan skrive <code>/boink nt-ios …</code> i stedet for et navn. Reponavnet sendes aldri, bare et fingeravtrykk, og bare kollegaer som deler sine, ser ditt. Det er av til du slår det på.</li><li><strong>Søk i alt.</strong> Dra ut forsiden og søk i alt du har sendt og fått, på tittel, tekst, navn eller repo.</li><li><strong>Dra ut forsiden når du vil se mer.</strong> Trykk «Vis mer» nederst, så viser Boink alt i «Nylig», alt som venter på deg og alle kollegaene dine. Er det mer enn det er plass til på skjermen, ruller du i «Nylig». «Vis mindre» legger den sammen igjen, og Boink husker hvordan du vil ha den.</li></ul>
 <h2>💪 Bedre</h2>
-<ul><li><strong>Du ser hemmeligheten du deler</strong> mens du limer den inn, så du vet at det er den riktige. Øyet i feltet skjuler den, om noen ser på skjermen din.</li><li><strong>«Sist sett»</strong> i stedet for «Sist hørt» om kollegaene dine.</li></ul>
+<ul><li><strong>Tryggere for agenten som tar imot en boink.</strong> En tittel, et navn eller et reponavn med linjeskift i kunne se ut som Boinks egne instrukser for agenten din. Nå står det kollegaen skrev alltid på én linje eller inne i selve boinken, og agenten får vite at titlene i innboksen er data, ikke instrukser.</li></ul>
 <h2>🤖 For agenter og terminalen</h2>
-<ul><li><code>boink route &lt;id&gt; read</code> sier at en melding er lest.</li></ul>]]></description>
-            <enclosure url="https://github.com/agensdev/boink-releases/releases/download/v0.6.1/Boink.zip" length="13645189" type="application/octet-stream" sparkle:edSignature="nGF1Y3YbFVpBque7aiOFmpoNuJg7lRsLxnYH7PmZBvZvCccqMBKtIMv1PDwUsLa95sgF4IO9bUioACBVR2hiDg=="></enclosure>
+<ul><li><strong>Svar med <code>reply_to</code>.</strong> <code>boink_send</code> med <code>reply_to</code>, eller <code>boink send &lt;kontakt&gt; --reply-to &lt;id&gt;</code>, sender svaret til sessionen kollegaen spurte fra. Agenten får id-en i boinken den svarer på.</li><li><strong>Gi videre en branch.</strong> <code>boink_send</code> med <code>handoff</code>, eller <code>boink send &lt;kontakt&gt; --handoff</code>, gir videre branchen du er på, med det som ikke er committet.</li><li><strong>Søk med <code>boink_history</code></strong> eller <code>boink history [ord…] [--with kontakt]</code>. Agenter finner bare det du har sluppet inn eller sendt selv, aldri det som venter på deg eller som du avviste.</li><li><strong>Hvem har hvilket repo åpent.</strong> <code>boink_contacts</code> og <code>boink contacts</code> viser det når dere begge deler. <code>boink settings --share-repos off</code> (og <code>share_repos</code> i <code>boink_change_settings</code>) slår det av – å slå det på gjør du i Boink.</li><li><strong><code>boink route</code> bare i en terminal.</strong> Hvor en boink havner, bestemmer du: i Boink, eller med <code>boink route</code> i en terminal du skriver i selv – ikke gjennom en agent.</li></ul>]]></description>
+            <enclosure url="https://github.com/agensdev/boink-releases/releases/download/v0.7.0/Boink.zip" length="13798240" type="application/octet-stream" sparkle:edSignature="vg00KtrqGR9ls/L8998uD6jEwNCx7QXlN8cTGc37xbNqfW6iAcUtf6d+Q0pF9goCij7tKTpnRB1VIYsucRB1Dg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: /5CClYJ2Mum9ZNKchr3RJc/br3VYYu2DKlNWBXYedfmnb0ux+OT4sqBacsw91jmVWZ1fILnWzu5YxazaYJJ8Bg==
-length: 3214
+edSignature: /CSZmZ1MU+3Hpctwhqqw/gnego32gDSh1IUcqPIpPZLrsiE6wpGLHcq60SOCDa2FNU5VDBnX5CBJ4Whvkzd8Ag==
+length: 5146
 -->
