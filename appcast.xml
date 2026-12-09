@@ -4,10 +4,10 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Boink</title>
         <item>
-            <title>0.8.0</title>
-            <pubDate>Wed, 09 Dec 2026 14:49:14 +0000</pubDate>
-            <sparkle:version>41</sparkle:version>
-            <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+            <title>0.8.1</title>
+            <pubDate>Wed, 09 Dec 2026 20:03:09 +0000</pubDate>
+            <sparkle:version>42</sparkle:version>
+            <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<style>
@@ -22,16 +22,12 @@ li { margin: 0 0 6px; }
 code { font: 12px ui-monospace, Menlo, monospace; background: rgba(127,127,127,.16); padding: 1px 4px; border-radius: 4px; }
 a { color: #6e6ae8; }
 </style>
-<h2>✨ Nytt</h2>
-<ul><li><strong>Boink i et vindu.</strong> Trykk på vindusknappen øverst i Boink, eller dra panelet ned fra menylinjen og slipp det, så popper Boink ut som et eget vindu. Der har du en sidebar med det som venter på deg, det som har skjedd, og hver kollega for seg. En boink du åpner, fyller høyre side med hele teksten, filene, hvor den skal og hvor langt den har kommet, og du kan søke i alt du har sendt og tatt imot. Dra filer inn i vinduet for å sende dem: slipp dem på en kollega i sidebaren, til høyre mens du ser på en kollega, eller hvor som helst ellers og velg hvem etterpå. Lukker du vinduet, flyr det tilbake i menylinjen. Boink blir i menylinjen hele tiden, og du finner vinduet også i menyen på ikonet.</li></ul>
-<h2>💪 Bedre</h2>
-<ul><li><strong>Send en melding til en session, også etter at du har lest den.</strong> Er en melding fra en kollega noe en session bør vite om – en oppfølging på det den jobber med – trykker du «Send til en session» der du ser den i «Nylig». Agenten får hele meldingen, får vite at den var til deg, og spør deg før den gjør noe. Kortet som viser en ny melding, sier det samme i stedet for «Gi den til en agent».</li><li><strong>Klikk utenfor søkefeltet, så slipper det.</strong> Før ble markøren stående i feltet når du klikket ved siden av. Nå slipper feltet når du klikker et annet sted i Boink. Det samme gjelder de andre tekstfeltene, som svarfeltet.</li></ul>
-<h2>🐛 Fikset</h2>
-<ul><li><strong>«Vis alt» strekker ikke lenger tidslinjen.</strong> Når du trykket «Vis alt» på en lang boink, ble kortet høyt nok til hele teksten, men teksten fikk ikke plassen. Den havnet i stedet i lange, tomme linjer mellom «Sendt», «Levert» og «Ikke åpnet ennå». Nå blir kortet så høyt som teksten trenger, og ruller når den er lengre enn det er plass til.</li></ul>]]></description>
-            <enclosure url="https://github.com/agensdev/boink-releases/releases/download/v0.8.0/Boink.zip" length="14131923" type="application/octet-stream" sparkle:edSignature="zOxdiQO5VU+jrq7JCTKBIQ1u0Xu/4oEvAc1xarQ3PJX/iV3VivCBqdODk0wOm1xTCFNdQITPqlrNigSvqADdDg=="></enclosure>
+<h2>🤖 For agenter og terminalen</h2>
+<ul><li><strong>Agenten gjetter ikke lenger hvem du mener.</strong> Før gikk agenten ut fra at den du snakket om, var i Boink. Den sendte til den kontakten som lignet mest, så «Erik» kunne bli Lars-Erik. Nå sjekker agenten kontaktene dine først. Er personen ikke der, sier den det og tilbyr en invitasjon. Et navn som bare er en del av navnet til en kontakt, som et etternavn, sendes ikke: Boink sier hvem det ligner på, og agenten spør deg. Sier du ja, blir navnet et kallenavn, så neste gang går det rett gjennom. Det samme gjelder <code>boink send</code> i terminalen.</li></ul>]]></description>
+            <enclosure url="https://github.com/agensdev/boink-releases/releases/download/v0.8.1/Boink.zip" length="14134397" type="application/octet-stream" sparkle:edSignature="axMsxsfLQC29IrhiLuv2mqBGvTzXe/Av5T1jXOBDmsWGs/jJyJRMT09QknXZt4riljnEpchS7C03Ie7f1cVCDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: AnHDMb/6FpzDNiyXiq6PgWAwRSfPpEQIEyTIavISnbVmd+e2v/ltYpOLiQrElcRFf3s56Pm779xalWBzu9+ICg==
-length: 3619
+edSignature: sX/sQEr3XZ1UirPpT0TpVUA5PWaKC9ICmI057dDENv7uicFrnhe/UjtOYCCdRwN50PWajPsx8jH/EixAW7LwDA==
+length: 2366
 -->
