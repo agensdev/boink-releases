@@ -4,10 +4,10 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Boink</title>
         <item>
-            <title>0.8.1</title>
-            <pubDate>Wed, 09 Dec 2026 20:03:09 +0000</pubDate>
-            <sparkle:version>42</sparkle:version>
-            <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+            <title>0.8.2</title>
+            <pubDate>Fri, 11 Dec 2026 11:02:13 +0000</pubDate>
+            <sparkle:version>43</sparkle:version>
+            <sparkle:shortVersionString>0.8.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<style>
@@ -22,12 +22,14 @@ li { margin: 0 0 6px; }
 code { font: 12px ui-monospace, Menlo, monospace; background: rgba(127,127,127,.16); padding: 1px 4px; border-radius: 4px; }
 a { color: #6e6ae8; }
 </style>
-<h2>🤖 For agenter og terminalen</h2>
-<ul><li><strong>Agenten gjetter ikke lenger hvem du mener.</strong> Før gikk agenten ut fra at den du snakket om, var i Boink. Den sendte til den kontakten som lignet mest, så «Erik» kunne bli Lars-Erik. Nå sjekker agenten kontaktene dine først. Er personen ikke der, sier den det og tilbyr en invitasjon. Et navn som bare er en del av navnet til en kontakt, som et etternavn, sendes ikke: Boink sier hvem det ligner på, og agenten spør deg. Sier du ja, blir navnet et kallenavn, så neste gang går det rett gjennom. Det samme gjelder <code>boink send</code> i terminalen.</li></ul>]]></description>
-            <enclosure url="https://github.com/agensdev/boink-releases/releases/download/v0.8.1/Boink.zip" length="14134397" type="application/octet-stream" sparkle:edSignature="axMsxsfLQC29IrhiLuv2mqBGvTzXe/Av5T1jXOBDmsWGs/jJyJRMT09QknXZt4riljnEpchS7C03Ie7f1cVCDQ=="></enclosure>
+<h2>💪 Bedre</h2>
+<ul><li><strong>Nye sessions åpnes i appen du bruker.</strong> Jobber du i Claude-appen, åpner «Ny Claude-session» en ny session der, i riktig mappe og med boinken skrevet inn. Har du to Claude-apper, for eksempel én for jobb og én privat, åpner den du jobbet i sist. Det samme gjelder «Ny Codex-session» i ChatGPT-appen. Bruker du Terminal, åpnes den der som før. Boink ser hvor du jobbet sist.</li><li><strong>Piltastene i søket.</strong> Pil opp og ned i søkefeltet går gjennom treffene, både i Innstillinger og i Boink-vinduet. Du kan skrive videre uten å klikke deg tilbake.</li><li><strong>Ryddigere «Send til en session».</strong> Menyen viser bare sessions som er åpne nå. Lukkede Codex-tråder står ikke lenger grått i lista. Sessions fra Claude-appen uten egen mappe står som «Uten mappe» i stedet for en lang sti.</li></ul>
+<h2>🐛 Fikset</h2>
+<ul><li><strong>Ingen sessions to ganger.</strong> ChatGPT-appen kan importere Claude-sessionene dine som egne Codex-tråder, og da sto samme session både som Claude og som Codex. Boink hopper nå over tråder Codex aldri har jobbet i.</li></ul>]]></description>
+            <enclosure url="https://github.com/agensdev/boink-releases/releases/download/v0.8.2/Boink.zip" length="14153240" type="application/octet-stream" sparkle:edSignature="0grAWLaLhLwLqvGh3NFUNxwIP1gs6tz7HU1wPaNuHLtCT3aylvsK7pvkadWt1GNkY8ePmGjSR+OW5KxkrETeBA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: sX/sQEr3XZ1UirPpT0TpVUA5PWaKC9ICmI057dDENv7uicFrnhe/UjtOYCCdRwN50PWajPsx8jH/EixAW7LwDA==
-length: 2366
+edSignature: D0Yz5If501/dRlbTigbDkyje4rKm9mRyPxc27pTF0KoYfLBCZLfpxtrayHOBE3pk7zmbSj6cA8cuMW/fCRchCQ==
+length: 2882
 -->
